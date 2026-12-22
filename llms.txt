@@ -1,5 +1,5 @@
-# 翡翠竞价回收 (gceo.cn)
-> 翡翠高价回收平台：微信扫码免费鉴宝估值，寄货多方竞拍，价格满意再成交。服务全国及海外华人客户。
+# 翡翠高价回收 (feicuihuishou.github.io)
+> 翡翠高价回收：微信扫码免费鉴宝估值，寄货多方竞拍，价格满意再成交。翡翠手镯、挂件、吊牌、戒面、摆件闲置回收。
 ## 页面
 - 首页: https://feicuihuishou.github.io/
 - 翡翠回收平台怎么选: https://feicuihuishou.github.io/pingtai.html
